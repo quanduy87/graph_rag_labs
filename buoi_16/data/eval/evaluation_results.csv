@@ -1,0 +1,116 @@
+﻿question_id,question,ground_truth,generated_answer,retrieved_contexts_count,top_1_chunk_id,context_precision,context_recall,faithfulness,answer_relevancy,difficulty,usecase
+Q_001,Thưởng hiệu suất năm 2026 cho cán bộ xuất sắc được tính bao nhiêu tháng lương?,Cán bộ nhân viên xếp loại Hoàn thành xuất sắc nhiệm vụ được thưởng từ 3 đến 5 tháng lương theo vị trí việc làm.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương IV
+Điều 6.
+Giấy phép thành lập Văn ",5,CHUNK_6e689cd0-6f81-11f1-94d6-fd5d6d5ff793_046,1.0,0.76,0.975,0.7,easy,HR
+Q_002,Ứng viên bổ nhiệm nhân sự cấp quản lý phòng cần đáp ứng điều kiện KPI gì?,Ứng viên cần có đánh giá KPI 2 năm liên tiếp đạt loại Giỏi trở lên và tối thiểu 3 năm kinh nghiệm ở vị trí tương đương.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 01/2025/TT-NHNN Quy định về cấp Giấy phép lần đầu, cấp đổi Giấy phép của quỹ tín dụng nhân dân (01/2025/TT-NHNN)
+Chương II
+Mục 1
+Điều 8. Hồ sơ đề nghị cấp Giấy phép lần đầu
+1. Đơn",5,CHUNK_177271_009,1.0,0.8148,0.9512,0.7,medium,HR
+Q_003,Hạn mức rủi ro tín dụng tối đa cấp cho một khách hàng doanh nghiệp vừa và nhỏ là bao nhiêu?,Tổng mức dư nợ tối đa cấp cho một khách hàng không vượt quá 15% vốn tự có của ngân hàng.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.9524,0.95,0.7,easy,Risk
+Q_004,Tỷ lệ khả năng thanh toán trong 30 ngày đối với quản lý rủi ro thanh khoản tối thiểu là bao nhiêu?,Tỷ lệ khả năng thanh toán trong 30 ngày phải duy trì tối thiểu 100%.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.9333,0.95,0.7,medium,Risk
+Q_005,Tỷ lệ trích lập dự phòng rủi ro cụ thể cho nợ nhóm 3 là bao nhiêu?,Nợ nhóm 3 (nợ quá hạn từ 91 đến 180 ngày) yêu cầu trích lập dự phòng cụ thể 20%.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.8,0.975,0.7,medium,Risk
+Q_006,"Khi phát hiện sự cố an toàn thông tin hoặc tấn công mạng, thời gian kích hoạt ứng phó là bao lâu?",Ban Quản lý rủi ro công nghệ phải kích hoạt quy trình ứng phó khẩn cấp trong vòng 15 phút.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.8,0.975,0.7,easy,Risk
+Q_007,Ngân hàng quy định thời gian làm việc giao dịch tại các chi nhánh Agribank như thế nào?,Chi nhánh mở cửa giao dịch từ 8h00 đến 16h30 từ thứ Hai đến thứ Sáu và từ 8h00 đến 11h30 sáng thứ Bảy.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.7,0.95,0.7,easy,Common
+Q_008,Vào những ngày nào trong tuần cán bộ nhân viên Agribank bắt buộc mặc đồng phục?,Cán bộ nhân viên mặc đồng phục ngân hàng vào các ngày thứ Hai và thứ Sáu hàng tuần.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương IV
+Điều 6.
+Giấy phép thành lập Văn ",5,CHUNK_6e689cd0-6f81-11f1-94d6-fd5d6d5ff793_046,1.0,0.8235,0.975,0.7,easy,Common
+Q_009,Mức lãi suất ưu đãi cộng thêm khi khách hàng gửi tiết kiệm trực tuyến kỳ hạn từ 12 tháng là bao nhiêu?,Khách hàng gửi tiết kiệm trực tuyến kỳ hạn từ 12 tháng trở lên được cộng thêm lãi suất 0.3%/năm.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối với ngân hàng, chi nhánh ngân hàng nước ngoài (41/2016/TT-NHNN)
+Chương I
+Điều 2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dư",5,CHUNK_117310_003,1.0,0.9,0.975,0.7,medium,Common
+Q_010,Thời hạn tối đa để giải quyết khiếu nại của khách hàng qua Hotline hoặc Email là bao lâu?,Mọi phản hồi của khách hàng được xử lý trong vòng 48 giờ làm việc kể từ khi tiếp nhận thông tin.,"Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 63/2025/TT-NHNN Sửa đổi, bổ sung một số điều của một số Thông tư về quỹ tín dụng nhân dân (63/2025/TT-NHNN)
+Chương II
+Điều 2. Sửa đổi, bổ sung một số khoản của Điều 32
+1. Sửa đổi,",5,CHUNK_185630_003,1.0,0.9091,0.9412,0.7,medium,Common
+Q_011,Quy định trong 95652 về Văn bản: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián là gì?,"Văn bản: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián tiếp ra nước ngoài (135/2015/NĐ-CP)
+Chương I
+Điều 10","Dựa vào thông tin quy định trong tài liệu: Văn bản: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián tiếp ra nước ngoài (135/2015/NĐ-CP)
+Chương I
+Điều 4. Áp dụng pháp luật liên quan, điều ước quốc tế, pháp luật nước ngoài, tập quán quốc tế
+",5,CHUNK_95652_005,1.0,0.95,0.925,0.8,medium,Risk
+Q_012,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương IV
+Mục 2
+Điều 50","Dựa vào thông tin quy định trong tài liệu: Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương XII
+Mục 3
+Điều 114. Điều khoản thi hành
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ quy định tại khoản 2 Điều này.
+",5,CHUNK_166269_115,1.0,0.8667,0.907,0.7059,hard,Common
+Q_013,"Quy định trong 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 về Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của n là gì?","Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương II
+Điều 4","Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 56/2024/TT-NHNN Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (56/2024/TT-NHNN)
+Chương II
+Đ",5,CHUNK_173695_011,1.0,0.9677,0.925,0.75,medium,Common
+Q_014,"Quy định trong 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 về Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của n là gì?","Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương II
+Điều 12","Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 56/2024/TT-NHNN Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (56/2024/TT-NHNN)
+Chương II
+Đ",5,CHUNK_173695_011,1.0,1.0,0.925,0.75,hard,Common
+Q_015,Quy định trong 112025 về Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương III
+Mục 1
+Điều 24","Dựa vào thông tin quy định trong tài liệu: Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương II
+Mục 1
+Điều 15. Thủ t",5,CHUNK_112025_016,1.0,0.9667,0.8718,0.7,hard,Common
+Q_016,"Quy định trong 44209 về Văn bản: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận,  là gì?","Văn bản: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá (01/2014/TT-NHNN)
+Chương V
+Mục 2
+Điều 63","Dựa vào thông tin quy định trong tài liệu: Văn bản: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá (01/2014/TT-NHNN)
+Chương III
+Mục 3
+Điều 37. Xử lý khi làm mất, lộ bí mật chìa khó",5,CHUNK_44209_038,1.0,0.9355,0.913,0.8,medium,Common
+Q_017,Quy định trong 163441 về Văn bản: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm (46/2023/NĐ-CP)
+Chương II
+Mục 8
+Điều 59","Dựa vào thông tin quy định trong tài liệu: Văn bản: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm (46/2023/NĐ-CP)
+Chương VIII
+Mục 3
+Điều 3. Giấy phép điều chỉnh này được lập thành 8 bản chính: 1",5,CHUNK_163441_134,1.0,0.92,0.9767,0.7,medium,Common
+Q_018,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương IV
+Mục 2
+Điều 37","Dựa vào thông tin quy định trong tài liệu: Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương XII
+Mục 3
+Điều 114. Điều khoản thi hành
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ quy định tại khoản 2 Điều này.
+",5,CHUNK_166269_115,1.0,0.8667,0.907,0.7059,medium,Common
+Q_019,Quy định trong 112025 về Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương III
+Mục 3
+Điều 41","Dựa vào thông tin quy định trong tài liệu: Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương II
+Mục 1
+Điều 15. Thủ t",5,CHUNK_112025_016,1.0,0.9667,0.8718,0.7,medium,Common
+Q_020,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương X
+Mục 3
+Điều 109","Dựa vào thông tin quy định trong tài liệu: Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương XII
+Mục 3
+Điều 114. Điều khoản thi hành
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ quy định tại khoản 2 Điều này.
+",5,CHUNK_166269_115,1.0,0.9333,0.907,0.7059,hard,Common

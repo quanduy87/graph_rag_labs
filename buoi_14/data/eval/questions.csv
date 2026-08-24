@@ -1,0 +1,16 @@
+question_id,question,expected_chunk_id,query_type,note
+Q01,Thông tư số 01/2014/TT-NHNN quy định về điều gì?,CHUNK_44209_001,EXACT_KEYWORD,Kiểm tra exact match tên thông tư
+Q02,Tiêu chuẩn chức danh thủ kho tiền và thủ quỹ ngân hàng,CHUNK_44209_025,SEMANTIC,Kiểm tra ngữ nghĩa quy định chức danh kho quỹ
+Q03,Quy trình vận chuyển tiền mặt trong hệ thống ngân hàng theo Thông tư 01/2014/TT-NHNN,CHUNK_44209_048,MIXED,Kiểm tra kết hợp số hiệu và ngữ nghĩa vận chuyển
+Q04,Nghị định số 73/2016/NĐ-CP hướng dẫn thi hành luật nào?,CHUNK_112025_001,EXACT_KEYWORD,Kiểm tra exact match nghị định bảo hiểm
+Q05,Nghiệp vụ bảo hiểm nhân thọ và bảo hiểm sức khỏe gồm những gì?,CHUNK_112025_005,SEMANTIC,Kiểm tra ngữ nghĩa sản phẩm bảo hiểm
+Q06,Thời hạn hiệu lực và phạm vi áp dụng của Nghị định 73/2016/NĐ-CP,CHUNK_112025_001,MIXED,Kiểm tra hiệu lực pháp lý và mã hiệu
+Q07,Luật Hợp tác xã số 17/2023/QH15,CHUNK_166269_001,EXACT_KEYWORD,Kiểm tra tên Luật Hợp tác xã
+Q08,Chính sách ưu đãi thuế và phí đối với hợp tác xã,CHUNK_166269_023,SEMANTIC,Kiểm tra ngữ nghĩa chính sách thuế
+Q09,Quy định về đăng ký thành lập hợp tác xã theo Luật 17/2023/QH15,CHUNK_166269_023,MIXED,Kiểm tra kết hợp Luật 17/2023 và thủ tục
+Q10,Thông tư số 43/2024/TT-NHNN sửa đổi thông tư nào?,CHUNK_169221_001,EXACT_KEYWORD,Kiểm tra thông tư sửa đổi
+Q11,Quản lý dự trữ ngoại hối nhà nước và ngân hối quốc gia,CHUNK_169221_007,SEMANTIC,Kiểm tra ngữ nghĩa ngoại hối
+Q12,Chế độ báo cáo an toàn kho quỹ ngân hàng theo 01/2014/TT-NHNN,CHUNK_44209_070,MIXED,Kiểm tra báo cáo kho quỹ
+Q13,Đối tượng được phép vào cửa kho tiền ngân hàng,CHUNK_44209_040,SEMANTIC,Kiểm tra ngữ nghĩa an toàn kho tiền
+Q14,Xử lý trường hợp kiểm đếm thừa hoặc thiếu tiền mặt,CHUNK_44209_065,SEMANTIC,Kiểm tra quy trình kiểm đếm
+Q15,Thông tư 41/2016/TT-NHNN quy định tỷ lệ an toàn vốn,CHUNK_117310_001,EXACT_KEYWORD,Kiểm tra quy định tỷ lệ an toàn vốn

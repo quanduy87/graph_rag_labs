@@ -1,0 +1,47 @@
+=== BUOI 16 CHUNKS_SECURE.CSV ===
+Total Chunks: 792
+Unique Documents Count: 15
+Doc ID: 44209 | Title: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận, bảo quản, | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 177271 | Title: Thông tư số 01/2025/TT-NHNN Quy định về cấp Giấy phép lần đầ | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 112025 | Title: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật k | Issuer: Chính phủ
+Doc ID: 169221 | Title: Thông tư số 43/2024/TT-NHNN sửa đổi, bổ sung một số điều của | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 163441 | Title: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số | Issuer: Chính phủ
+Doc ID: 168220 | Title: Thông tư số 27/2024/TT-NHNN Quy định về việc ngân hàng hợp t | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 174218 | Title: Thông tư số 62/2024/TT-NHNN Quy định điều kiện, hồ sơ, thủ t | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 117310 | Title: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối v | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 112924 | Title: Thông tư số 105/2016/TT-BTC Hướng dẫn hoạt động đầu tư gián  | Issuer: Bộ Tài chính
+Doc ID: 166269 | Title: Luật Hợp tác xã số 17/2023/QH15 | Issuer: Quốc hội
+Doc ID: 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 | Title: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng  | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 185630 | Title: Thông tư số 63/2025/TT-NHNN Sửa đổi, bổ sung một số điều của | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 173695 | Title: Thông tư số 56/2024/TT-NHNN Quy định hồ sơ, thủ tục cấp Giấy | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 95652 | Title: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián tiếp ra  | Issuer: Chính phủ
+Doc ID: 25692 | Title: Ngân hàng Nhà nước Việt Nam | Issuer: Quốc hội
+
+=== BUOI 17 CHUNKS_COMBINED_SECURE.CSV ===
+Total Chunks: 811
+Unique Documents Count: 25
+Doc ID: 44209 | Title: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận, bảo quản, | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 177271 | Title: Thông tư số 01/2025/TT-NHNN Quy định về cấp Giấy phép lần đầ | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 112025 | Title: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật k | Issuer: Chính phủ
+Doc ID: 169221 | Title: Thông tư số 43/2024/TT-NHNN sửa đổi, bổ sung một số điều của | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 163441 | Title: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số | Issuer: Chính phủ
+Doc ID: 168220 | Title: Thông tư số 27/2024/TT-NHNN Quy định về việc ngân hàng hợp t | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 174218 | Title: Thông tư số 62/2024/TT-NHNN Quy định điều kiện, hồ sơ, thủ t | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 117310 | Title: Thông tư số 41/2016/TT-NHNN Quy định tỷ lệ an toàn vốn đối v | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 112924 | Title: Thông tư số 105/2016/TT-BTC Hướng dẫn hoạt động đầu tư gián  | Issuer: Bộ Tài chính
+Doc ID: 166269 | Title: Luật Hợp tác xã số 17/2023/QH15 | Issuer: Quốc hội
+Doc ID: 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 | Title: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng  | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 185630 | Title: Thông tư số 63/2025/TT-NHNN Sửa đổi, bổ sung một số điều của | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 173695 | Title: Thông tư số 56/2024/TT-NHNN Quy định hồ sơ, thủ tục cấp Giấy | Issuer: Ngân hàng Nhà nước Việt Nam
+Doc ID: 95652 | Title: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián tiếp ra  | Issuer: Chính phủ
+Doc ID: 25692 | Title: Ngân hàng Nhà nước Việt Nam | Issuer: Quốc hội
+Doc ID: agr_at01 | Title: Quy định nội bộ số 100/QĐ-NHNO-AT về Giao nhận, bảo quản, vậ | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_car02 | Title: Quy định nội bộ số 250/QĐ-NHNO-QLRR về Quản lý tỷ lệ an toàn | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_td03 | Title: Quy chế tín dụng nội bộ số 315/QC-NHNO-TD về Phán quyết và P | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_fx04 | Title: Quy định nội bộ số 410/QĐ-NHNO-TTNH về Quản lý trạng thái ng | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_gp05 | Title: Quy chế số 520/QC-NHNO-MANGLUOI về Mở rộng mạng lưới chi nhá | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_bh06 | Title: Quy định nội bộ số 180/QĐ-NHNO-BH về Mua bảo hiểm rủi ro ngh | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_it07 | Title: Quy chế bảo mật CNTT số 600/QC-NHNO-CNTT về An toàn thông ti | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_hr08 | Title: Quy định nội bộ số 88/QĐ-NHNO-NS về Quy hoạch, bổ nhiệm và q | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_tc09 | Title: Quy chế tài chính số 720/QC-NHNO-TC về Chế độ chi tiêu và mu | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)
+Doc ID: agr_xln10 | Title: Quy định nội bộ số 390/QĐ-NHNO-XLN về Phân loại nợ và Xử lý  | Issuer: Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank)

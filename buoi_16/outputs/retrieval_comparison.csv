@@ -1,0 +1,16 @@
+﻿question_id,question,query_type,expected_chunk_id,bm25_rank,dense_rank,hybrid_rank,rerank_rank
+Q01,Thông tư số 01/2014/TT-NHNN quy định về điều gì?,EXACT_KEYWORD,CHUNK_44209_001,,,,
+Q02,Tiêu chuẩn chức danh thủ kho tiền và thủ quỹ ngân hàng,SEMANTIC,CHUNK_44209_025,1.0,1.0,1.0,1.0
+Q03,Quy trình vận chuyển tiền mặt trong hệ thống ngân hàng theo Thông tư 01/2014/TT-NHNN,MIXED,CHUNK_44209_048,,4.0,,
+Q04,Nghị định số 73/2016/NĐ-CP hướng dẫn thi hành luật nào?,EXACT_KEYWORD,CHUNK_112025_001,,,,
+Q05,Nghiệp vụ bảo hiểm nhân thọ và bảo hiểm sức khỏe gồm những gì?,SEMANTIC,CHUNK_112025_005,,,,
+Q06,Thời hạn hiệu lực và phạm vi áp dụng của Nghị định 73/2016/NĐ-CP,MIXED,CHUNK_112025_001,,,,
+Q07,Luật Hợp tác xã số 17/2023/QH15,EXACT_KEYWORD,CHUNK_166269_001,1.0,,,
+Q08,Chính sách ưu đãi thuế và phí đối với hợp tác xã,SEMANTIC,CHUNK_166269_023,1.0,1.0,1.0,1.0
+Q09,Quy định về đăng ký thành lập hợp tác xã theo Luật 17/2023/QH15,MIXED,CHUNK_166269_023,,,,
+Q10,Thông tư số 43/2024/TT-NHNN sửa đổi thông tư nào?,EXACT_KEYWORD,CHUNK_169221_001,1.0,,4.0,
+Q11,Quản lý dự trữ ngoại hối nhà nước và ngân hối quốc gia,SEMANTIC,CHUNK_169221_007,,,,
+Q12,Chế độ báo cáo an toàn kho quỹ ngân hàng theo 01/2014/TT-NHNN,MIXED,CHUNK_44209_070,1.0,1.0,1.0,1.0
+Q13,Đối tượng được phép vào cửa kho tiền ngân hàng,SEMANTIC,CHUNK_44209_040,1.0,,5.0,1.0
+Q14,Xử lý trường hợp kiểm đếm thừa hoặc thiếu tiền mặt,SEMANTIC,CHUNK_44209_065,1.0,1.0,1.0,1.0
+Q15,Thông tư 41/2016/TT-NHNN quy định tỷ lệ an toàn vốn,EXACT_KEYWORD,CHUNK_117310_001,1.0,,5.0,

@@ -1,0 +1,51 @@
+﻿question_id,question,ground_truth,chunk_id,document_id,difficulty,usecase
+Q_001,Thưởng hiệu suất năm 2026 cho cán bộ xuất sắc được tính bao nhiêu tháng lương?,Cán bộ nhân viên xếp loại Hoàn thành xuất sắc nhiệm vụ được thưởng từ 3 đến 5 tháng lương theo vị trí việc làm.,CHUNK_HR_01,DOC_HR_2026,easy,HR
+Q_002,Ứng viên bổ nhiệm nhân sự cấp quản lý phòng cần đáp ứng điều kiện KPI gì?,Ứng viên cần có đánh giá KPI 2 năm liên tiếp đạt loại Giỏi trở lên và tối thiểu 3 năm kinh nghiệm ở vị trí tương đương.,CHUNK_HR_02,DOC_HR_2026,medium,HR
+Q_003,Hạn mức rủi ro tín dụng tối đa cấp cho một khách hàng doanh nghiệp vừa và nhỏ là bao nhiêu?,Tổng mức dư nợ tối đa cấp cho một khách hàng không vượt quá 15% vốn tự có của ngân hàng.,CHUNK_RISK_01,DOC_RISK_2026,easy,Risk
+Q_004,Tỷ lệ khả năng thanh toán trong 30 ngày đối với quản lý rủi ro thanh khoản tối thiểu là bao nhiêu?,Tỷ lệ khả năng thanh toán trong 30 ngày phải duy trì tối thiểu 100%.,CHUNK_RISK_02,DOC_RISK_2026,medium,Risk
+Q_005,Tỷ lệ trích lập dự phòng rủi ro cụ thể cho nợ nhóm 3 là bao nhiêu?,Nợ nhóm 3 (nợ quá hạn từ 91 đến 180 ngày) yêu cầu trích lập dự phòng cụ thể 20%.,CHUNK_RISK_03,DOC_RISK_2026,medium,Risk
+Q_006,"Khi phát hiện sự cố an toàn thông tin hoặc tấn công mạng, thời gian kích hoạt ứng phó là bao lâu?",Ban Quản lý rủi ro công nghệ phải kích hoạt quy trình ứng phó khẩn cấp trong vòng 15 phút.,CHUNK_RISK_04,DOC_RISK_2026,easy,Risk
+Q_007,Ngân hàng quy định thời gian làm việc giao dịch tại các chi nhánh Agribank như thế nào?,Chi nhánh mở cửa giao dịch từ 8h00 đến 16h30 từ thứ Hai đến thứ Sáu và từ 8h00 đến 11h30 sáng thứ Bảy.,CHUNK_COM_01,DOC_GENERAL_2026,easy,Common
+Q_008,Vào những ngày nào trong tuần cán bộ nhân viên Agribank bắt buộc mặc đồng phục?,Cán bộ nhân viên mặc đồng phục ngân hàng vào các ngày thứ Hai và thứ Sáu hàng tuần.,CHUNK_COM_02,DOC_GENERAL_2026,easy,Common
+Q_009,Mức lãi suất ưu đãi cộng thêm khi khách hàng gửi tiết kiệm trực tuyến kỳ hạn từ 12 tháng là bao nhiêu?,Khách hàng gửi tiết kiệm trực tuyến kỳ hạn từ 12 tháng trở lên được cộng thêm lãi suất 0.3%/năm.,CHUNK_COM_04,DOC_GENERAL_2026,medium,Common
+Q_010,Thời hạn tối đa để giải quyết khiếu nại của khách hàng qua Hotline hoặc Email là bao lâu?,Mọi phản hồi của khách hàng được xử lý trong vòng 48 giờ làm việc kể từ khi tiếp nhận thông tin.,CHUNK_COM_05,DOC_GENERAL_2026,medium,Common
+Q_011,Quy định trong 95652 về Văn bản: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián là gì?,"Văn bản: Nghị định số 135/2015/NĐ-CP Quy định về đầu tư gián tiếp ra nước ngoài (135/2015/NĐ-CP)
+Chương I
+Điều 10",CHUNK_95652_011,95652,medium,Risk
+Q_012,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương IV
+Mục 2
+Điều 50",CHUNK_166269_051,166269,hard,Common
+Q_013,"Quy định trong 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 về Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của n là gì?","Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương II
+Điều 4",CHUNK_6e689cd0-6f81-11f1-94d6-fd5d6d5ff793_005,6e689cd0-6f81-11f1-94d6-fd5d6d5ff793,medium,Common
+Q_014,"Quy định trong 6e689cd0-6f81-11f1-94d6-fd5d6d5ff793 về Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của n là gì?","Văn bản: Quy định hồ sơ, thủ tục cấp Giấy phép lần đầu của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài (52/VBHN-NHNN)
+Chương II
+Điều 12",CHUNK_6e689cd0-6f81-11f1-94d6-fd5d6d5ff793_013,6e689cd0-6f81-11f1-94d6-fd5d6d5ff793,hard,Common
+Q_015,Quy định trong 112025 về Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương III
+Mục 1
+Điều 24",CHUNK_112025_025,112025,hard,Common
+Q_016,"Quy định trong 44209 về Văn bản: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận,  là gì?","Văn bản: Thông tư số 01/2014/TT-NHNN Quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá (01/2014/TT-NHNN)
+Chương V
+Mục 2
+Điều 63",CHUNK_44209_064,44209,medium,Common
+Q_017,Quy định trong 163441 về Văn bản: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm (46/2023/NĐ-CP)
+Chương II
+Mục 8
+Điều 59",CHUNK_163441_060,163441,medium,Common
+Q_018,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương IV
+Mục 2
+Điều 37",CHUNK_166269_038,166269,medium,Common
+Q_019,Quy định trong 112025 về Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hà là gì?,"Văn bản: Nghị định số 73/2016/NĐ-CP Quy định chi tiết thi hành Luật kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm (73/2016/NĐ-CP)
+Chương III
+Mục 3
+Điều 41",CHUNK_112025_042,112025,medium,Common
+Q_020,"Quy định trong 166269 về Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chươ là gì?","Văn bản: Luật Hợp tác xã số 17/2023/QH15 (17/2023/QH15)
+Chương X
+Mục 3
+Điều 109",CHUNK_166269_110,166269,hard,Common

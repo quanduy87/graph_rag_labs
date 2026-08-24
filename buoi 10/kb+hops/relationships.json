@@ -1,0 +1,172 @@
+[
+  {
+    "source": "DOC_AGRI_2026_C001",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_02",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_03",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_02",
+    "target": "DOC_AGRI_2026_MUC_03",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_02",
+    "target": "DOC_AGRI_2026_MUC_03",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_04",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_03",
+    "target": "DOC_AGRI_2026_DIEU_04",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_03",
+    "target": "DOC_AGRI_2026_DIEU_04",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_C005",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_04",
+    "target": "DOC_AGRI_2026_C005",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_04",
+    "target": "DOC_AGRI_2026_C005",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_06",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_03",
+    "target": "DOC_AGRI_2026_DIEU_06",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_C005",
+    "target": "DOC_AGRI_2026_DIEU_06",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_C007",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_06",
+    "target": "DOC_AGRI_2026_C007",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_06",
+    "target": "DOC_AGRI_2026_C007",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_08",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_C007",
+    "target": "DOC_AGRI_2026_CHUONG_08",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_09",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_08",
+    "target": "DOC_AGRI_2026_MUC_09",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_CHUONG_08",
+    "target": "DOC_AGRI_2026_MUC_09",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_10",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_09",
+    "target": "DOC_AGRI_2026_DIEU_10",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_09",
+    "target": "DOC_AGRI_2026_DIEU_10",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_C011",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_10",
+    "target": "DOC_AGRI_2026_C011",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_10",
+    "target": "DOC_AGRI_2026_C011",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_12",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_MUC_09",
+    "target": "DOC_AGRI_2026_DIEU_12",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_C011",
+    "target": "DOC_AGRI_2026_DIEU_12",
+    "type": "NEXT"
+  },
+  {
+    "source": "DOC_AGRI_2026_C013",
+    "target": "DOC_AGRI_2026",
+    "type": "PART_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_12",
+    "target": "DOC_AGRI_2026_C013",
+    "type": "PARENT_OF"
+  },
+  {
+    "source": "DOC_AGRI_2026_DIEU_12",
+    "target": "DOC_AGRI_2026_C013",
+    "type": "NEXT"
+  }
+]
