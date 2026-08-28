@@ -12,7 +12,7 @@ from audit_logger import AuditLogger
 
 class ComplianceGapChecker:
     """
-    AI Compliance Gap Checker cho Buổi 17.
+    AI Compliance Gap Checker cho Buổi 17 & Buổi 19.
     So sánh các yêu cầu tuân thủ Ngân hàng Nhà nước (External Requirement)
     với Quy định/Quy chế nội bộ Agribank (Internal Policy).
     """
@@ -23,6 +23,18 @@ class ComplianceGapChecker:
         self.adapter = SecureRetrievalAdapter(csv_path=self.data_path)
         self.logger = AuditLogger()
         self.df = pd.read_csv(self.data_path, encoding='utf-8-sig')
+        
+        self.llm_provider = os.getenv("LLM_PROVIDER", "ollama").lower()
+        self.ollama_client = None
+        if self.llm_provider == "ollama":
+            try:
+                from ollama_adapter import OllamaClient
+                self.ollama_client = OllamaClient()
+                print("[ComplianceGapChecker] Configured LLM_PROVIDER='ollama' using OllamaClient.")
+            except Exception as err:
+                print(f"[ComplianceGapChecker] Failed to init OllamaClient: {err}")
+        else:
+            print(f"[ComplianceGapChecker] Configured LLM_PROVIDER='{self.llm_provider}' using Gemini API.")
 
     def find_internal_evidence(self, external_req: Dict[str, Any], user_role: str = "Admin") -> Optional[Dict[str, Any]]:
         ext_text = str(external_req.get("text", "")).lower()
@@ -87,14 +99,54 @@ class ComplianceGapChecker:
             ext_t_lower = ext_text.lower()
             int_t_lower = int_evidence.lower()
 
-            if "an toàn vốn" in ext_t_lower or "car" in ext_t_lower:
-                classification = "CHENH_LECH"
-                reason = f"Quy định nội bộ Agribank ({matching_int['title']}) quy định tỷ lệ an toàn vốn tối thiểu là 9.0%, cao hơn mức chuẩn 8.0% theo Thông tư 41/2016/TT-NHNN."
-                confidence = 0.88
-            else:
-                classification = "DAP_UNG"
-                reason = f"Quy định nội bộ Agribank ({matching_int['title']} - {matching_int.get('article', '')}) đã thể chế hóa đầy đủ các yêu cầu tuân thủ của NHNN."
-                confidence = 0.92
+            classification = None
+            reason = None
+            confidence = 0.90
+
+            # Try LLM Gap Analysis via OllamaClient if provider is 'ollama'
+            if self.llm_provider == "ollama" and self.ollama_client:
+                gap_prompt = f"""Bạn là Chuyên gia Đánh giá Tuân thủ Ngân hàng Agribank.
+Hãy so sánh Yêu cầu Tuân thủ của Ngân hàng Nhà nước (NHNN) với Quy định Nội bộ Agribank:
+
+=== YÊU CẦU NHNN (EXTERNAL REQUIREMENT) ===
+Trích dẫn: {ext_citation}
+Nội dung: {ext_text}
+
+=== QUY ĐỊNH NỘI BỘ AGRIBANK (INTERNAL POLICY) ===
+Trích dẫn: {int_citation}
+Nội dung: {int_evidence}
+
+YÊU CẦU: Phân loại mức độ đáp ứng tuân thủ theo 1 trong các nhãn:
+- "DAP_UNG": Quy định nội bộ đã thể chế hóa đầy đủ yêu cầu NHNN.
+- "CHENH_LECH": Quy định nội bộ có chênh lệch chỉ số/ngưỡng/quy trình so với NHNN.
+- "THIEU": Thiếu quy định nội bộ tương ứng.
+- "CHUA_DU_BANG_CHUNG": Cần thêm văn bản để kết luận.
+
+Trả về duy nhất JSON hợp lệ:
+{{
+  "classification": "DAP_UNG | CHENH_LECH | THIEU | CHUA_DU_BANG_CHUNG",
+  "reason": "Giải thích chi tiết ngắn gọn...",
+  "confidence": 0.90
+}}
+"""
+                try:
+                    res_json = self.ollama_client.generate(gap_prompt, format_json=True, temperature=0.2)
+                    if isinstance(res_json, dict) and "classification" in res_json:
+                        classification = res_json.get("classification")
+                        reason = res_json.get("reason")
+                        confidence = float(res_json.get("confidence", 0.90))
+                except Exception as err:
+                    print(f"[ComplianceGapChecker] LLM Gap Analysis error: {err}. Using default logic.")
+
+            if not classification:
+                if "an toàn vốn" in ext_t_lower or "car" in ext_t_lower:
+                    classification = "CHENH_LECH"
+                    reason = f"Quy định nội bộ Agribank ({matching_int['title']}) quy định tỷ lệ an toàn vốn tối thiểu là 9.0%, cao hơn mức chuẩn 8.0% theo Thông tư 41/2016/TT-NHNN."
+                    confidence = 0.88
+                else:
+                    classification = "DAP_UNG"
+                    reason = f"Quy định nội bộ Agribank ({matching_int['title']} - {matching_int.get('article', '')}) đã thể chế hóa đầy đủ các yêu cầu tuân thủ của NHNN."
+                    confidence = 0.92
 
         result_item = {
             "gap_id": req_id,

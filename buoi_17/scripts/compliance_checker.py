@@ -8,7 +8,10 @@ from typing import List, Dict, Any, Optional
 
 # Ensure UTF-8 output encoding for Windows terminal
 if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 
 # Add scripts directory to sys.path
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -34,8 +37,21 @@ class AIComplianceCheckerEngine:
         
         # Load environment variables (.env)
         self.env_vars = self._load_env()
-        self.api_key = self.env_vars.get("GEMINI_API_KEY") or self.env_vars.get("LLM_API_KEY")
+        self.llm_provider = self.env_vars.get("LLM_PROVIDER", os.getenv("LLM_PROVIDER", "ollama")).lower()
+        self.api_key = self.env_vars.get("GEMINI_API_KEY") or self.env_vars.get("LLM_API_KEY") or os.getenv("GEMINI_API_KEY")
         self.model_name = self.env_vars.get("LLM_MODEL", "gemini-3.6-flash")
+
+        # Initialize OllamaClient if provider is set to ollama
+        self.ollama_client = None
+        if self.llm_provider == "ollama":
+            try:
+                from ollama_adapter import OllamaClient
+                self.ollama_client = OllamaClient()
+                print(f"[AIComplianceChecker] Configured LLM_PROVIDER='ollama' using OllamaClient.")
+            except Exception as err:
+                print(f"[AIComplianceChecker] Failed to initialize OllamaClient: {err}")
+        else:
+            print(f"[AIComplianceChecker] Configured LLM_PROVIDER='{self.llm_provider}' using Gemini API.")
 
         # Load chunks
         self.chunks = self._load_all_chunks()
@@ -118,7 +134,33 @@ TRẢ VỀ KẾT QUẢ DƯỚI DẠNG JSON HỢP LỆ (KHÔNG THÊM MARKDOWN TR�
 }}
 """
 
-        # Call Gemini REST API if key exists
+        # 1. Call Ollama Client if provider is 'ollama'
+        if self.llm_provider == "ollama":
+            if not self.ollama_client:
+                try:
+                    from ollama_adapter import OllamaClient
+                    self.ollama_client = OllamaClient()
+                except Exception as e:
+                    print(f"[AIComplianceChecker] Could not load OllamaClient: {e}", flush=True)
+
+            if self.ollama_client:
+                try:
+                    res = self.ollama_client.generate(prompt, format_json=True, temperature=0.2)
+                    if isinstance(res, dict) and "classification" in res:
+                        return res
+                    elif isinstance(res, str):
+                        raw_str = res.strip()
+                        if "```json" in raw_str:
+                            raw_str = raw_str.split("```json")[1].split("```")[0].strip()
+                        elif "```" in raw_str:
+                            raw_str = raw_str.split("```")[1].split("```")[0].strip()
+                        parsed = json.loads(raw_str)
+                        if isinstance(parsed, dict) and "classification" in parsed:
+                            return parsed
+                except Exception as e:
+                    print(f"[AIComplianceChecker] Ollama API call failed: {e}. Falling back...", flush=True)
+
+        # 2. Call Gemini REST API if provider is 'gemini' or fallback
         if self.api_key:
             models_to_try = ["models/gemini-3.6-flash", "models/gemini-2.5-flash", "models/gemini-flash-latest"]
             for full_m in models_to_try:
@@ -306,7 +348,7 @@ def run_test_suite():
 
     results = []
     for pair in test_pairs:
-        print(f"\n[+] Đang so sánh chéo domain '{pair['domain']}': {pair['skh_a']} vs {pair['skh_b']}...")
+        print(f"\n[+] Đang so sánh chéo domain '{pair['domain']}': {pair['skh_a']} vs {pair['skh_b']}...", flush=True)
         res = engine.check_compliance_conflict(
             so_ky_hieu_a=pair["skh_a"],
             article_a_keyword=pair["art_a"],
@@ -315,8 +357,8 @@ def run_test_suite():
             domain_name=pair["domain"]
         )
         results.append(res)
-        print(f"  -> Trạng thái: {res['classification']} | Loại: {res['conflict_type']} | Severity: {res['severity']}")
-        print(f"  -> Lý do: {res['reason']}")
+        print(f"  -> Trạng thái: {res['classification']} | Loại: {res['conflict_type']} | Severity: {res['severity']}", flush=True)
+        print(f"  -> Lý do: {res['reason']}", flush=True)
 
     # 1. Export CSV
     csv_file = os.path.join(outputs_dir, "compliance_conflicts.csv")

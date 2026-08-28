@@ -8,7 +8,10 @@ from typing import List, Dict, Any, Optional
 
 # Ensure UTF-8 output encoding for Windows terminal
 if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 
 # Add scripts directory to sys.path
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -34,8 +37,21 @@ class AIAuditChecklistGeneratorEngine:
         
         # Load environment variables (.env)
         self.env_vars = self._load_env()
-        self.api_key = self.env_vars.get("GEMINI_API_KEY") or self.env_vars.get("LLM_API_KEY")
+        self.llm_provider = self.env_vars.get("LLM_PROVIDER", os.getenv("LLM_PROVIDER", "ollama")).lower()
+        self.api_key = self.env_vars.get("GEMINI_API_KEY") or self.env_vars.get("LLM_API_KEY") or os.getenv("GEMINI_API_KEY")
         self.model_name = self.env_vars.get("LLM_MODEL", "gemini-3.6-flash")
+
+        # Initialize OllamaClient if provider is set to ollama
+        self.ollama_client = None
+        if self.llm_provider == "ollama":
+            try:
+                from ollama_adapter import OllamaClient
+                self.ollama_client = OllamaClient()
+                print(f"[AIAuditChecklistGen] Configured LLM_PROVIDER='ollama' using OllamaClient.")
+            except Exception as err:
+                print(f"[AIAuditChecklistGen] Failed to initialize OllamaClient: {err}")
+        else:
+            print(f"[AIAuditChecklistGen] Configured LLM_PROVIDER='{self.llm_provider}' using Gemini API.")
 
         # Load chunks
         self.chunks = self._load_all_chunks()
@@ -154,7 +170,42 @@ Sinh 4 mục kiểm tra (Checklist Items). Trả về duy nhất JSON array (kh�
 """
 
         llm_results = []
-        if self.api_key:
+
+        # 1. Call Ollama Client if provider is 'ollama'
+        if self.llm_provider == "ollama":
+            if not self.ollama_client:
+                try:
+                    from ollama_adapter import OllamaClient
+                    self.ollama_client = OllamaClient()
+                except Exception as e:
+                    print(f"[AIAuditChecklistGen] Could not load OllamaClient: {e}", flush=True)
+
+            if self.ollama_client:
+                try:
+                    res = self.ollama_client.generate(prompt, format_json=True, temperature=0.2)
+                    if isinstance(res, list):
+                        llm_results = res
+                    elif isinstance(res, dict):
+                        if "checklist" in res and isinstance(res["checklist"], list):
+                            llm_results = res["checklist"]
+                        elif "items" in res and isinstance(res["items"], list):
+                            llm_results = res["items"]
+                        else:
+                            llm_results = [res]
+                    elif isinstance(res, str):
+                        raw_str = res.strip()
+                        if "```json" in raw_str:
+                            raw_str = raw_str.split("```json")[1].split("```")[0].strip()
+                        elif "```" in raw_str:
+                            raw_str = raw_str.split("```")[1].split("```")[0].strip()
+                        parsed = json.loads(raw_str)
+                        if isinstance(parsed, list):
+                            llm_results = parsed
+                except Exception as e:
+                    print(f"[AIAuditChecklistGen] Ollama API call failed: {e}. Falling back...", flush=True)
+
+        # 2. Call Gemini REST API if provider is 'gemini' or fallback
+        if not llm_results and self.api_key:
             models_to_try = ["models/gemini-3.6-flash", "models/gemini-flash-latest"]
             for full_m in models_to_try:
                 url = f"https://generativelanguage.googleapis.com/v1beta/{full_m}:generateContent?key={self.api_key}"
@@ -271,12 +322,12 @@ def run_test_suite():
 
     all_checklist_items = []
     for d in domains_to_test:
-        print(f"\n[+] Đang sinh Checklist Kiểm toán cho Domain: '{d['domain']}' (Scope: '{d['unit']}')...")
+        print(f"\n[+] Đang sinh Checklist Kiểm toán cho Domain: '{d['domain']}' (Scope: '{d['unit']}')...", flush=True)
         items = engine.generate_checklist(domain=d["domain"], unit=d["unit"], user_role="Admin")
         all_checklist_items.extend(items)
-        print(f"  -> Đã sinh {len(items)} mục kiểm tra rủi ro.")
+        print(f"  -> Đã sinh {len(items)} mục kiểm tra rủi ro.", flush=True)
         for item in items:
-            print(f"     * [{item['item_id']}] [{item['risk_level']}] {item['audit_question'][:90]}...")
+            print(f"     * [{item['item_id']}] [{item['risk_level']}] {item['audit_question'][:90]}...", flush=True)
 
     # 1. Export CSV
     csv_file = os.path.join(outputs_dir, "audit_checklist_results.csv")

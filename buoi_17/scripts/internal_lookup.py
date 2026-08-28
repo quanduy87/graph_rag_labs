@@ -21,7 +21,19 @@ class InternalLookupPipeline:
         self.adapter = SecureRetrievalAdapter()
         self.logger = AuditLogger()
         self.model_name = model_name
+        self.llm_provider = os.getenv("LLM_PROVIDER", "ollama").lower()
         self.api_key = os.getenv("GEMINI_API_KEY")
+
+        self.ollama_client = None
+        if self.llm_provider == "ollama":
+            try:
+                from ollama_adapter import OllamaClient
+                self.ollama_client = OllamaClient()
+                print("[InternalLookupPipeline] Configured LLM_PROVIDER='ollama' using OllamaClient.")
+            except Exception as err:
+                print(f"[InternalLookupPipeline] Failed to init OllamaClient: {err}")
+        else:
+            print(f"[InternalLookupPipeline] Configured LLM_PROVIDER='{self.llm_provider}' using Gemini API.")
 
     def generate_llm_answer(self, question: str, retrieved_chunks: List[Dict[str, Any]]) -> str:
         """
@@ -76,7 +88,26 @@ CÂU HỎI NGƯỜI DÙNG:
 
 CÂU TRẢ LỜI (kèm trích dẫn):"""
 
-        # Attempt API Call with Timeout
+        # 1. Attempt call via OllamaClient if provider is 'ollama'
+        if self.llm_provider == "ollama":
+            if not self.ollama_client:
+                try:
+                    from ollama_adapter import OllamaClient
+                    self.ollama_client = OllamaClient()
+                except Exception as err:
+                    print(f"[InternalLookupPipeline] Failed to load OllamaClient: {err}")
+
+            if self.ollama_client:
+                try:
+                    res_ans = self.ollama_client.generate(prompt, format_json=False, temperature=0.2)
+                    if res_ans and isinstance(res_ans, str) and not res_ans.startswith("[RULE-ENGINE FALLBACK]"):
+                        return res_ans.strip()
+                    elif isinstance(res_ans, dict) and res_ans.get("mode") != "rule_engine_fallback":
+                        return res_ans.get("response", str(res_ans))
+                except Exception as err:
+                    print(f"[InternalLookupPipeline] Ollama API call error: {err}. Falling back...")
+
+        # 2. Attempt API Call with Timeout if provider is 'gemini' or fallback
         if self.api_key:
             try:
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model_name}:generateContent?key={self.api_key}"
